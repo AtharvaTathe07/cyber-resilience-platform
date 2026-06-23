@@ -1,0 +1,12 @@
+nohup: ignoring input
+INFO:     Started server process [8605]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8006 (Press CTRL+C to quit)
+INFO:     127.0.0.1:60310 - "GET /topology HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50650 - "GET /topology HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46420 - "GET /topology HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38842 - "GET /topology HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56322 - "GET /topology HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56338 - "GET /topology HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56346 - "GET /topology HTTP/1.1" 200 OK

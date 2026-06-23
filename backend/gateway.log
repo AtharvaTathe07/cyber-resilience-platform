@@ -1,0 +1,24 @@
+nohup: ignoring input
+INFO:     Started server process [8668]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:57264 - "GET /api/resilience-score HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57276 - "GET /api/threats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43286 - "GET /api/accounts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43290 - "GET /api/topology HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43306 - "POST /api/financial-impact HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43316 - "POST /api/recovery-plan HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39880 - "GET /api/resilience-score HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39896 - "GET /api/accounts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39884 - "GET /api/topology HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39880 - "GET /api/threats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60200 - "GET /api/resilience-score HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60212 - "GET /api/topology HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60220 - "GET /api/accounts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60200 - "GET /api/threats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57974 - "GET /api/resilience-score HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [8668]

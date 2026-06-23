@@ -1,0 +1,15 @@
+nohup: ignoring input
+INFO:     Started server process [8499]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     127.0.0.1:59302 - "GET /score HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57530 - "GET /score HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48966 - "GET /score HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33076 - "GET /score HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49686 - "GET /score HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54870 - "GET /score HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43648 - "GET /score HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43664 - "GET /score HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40620 - "GET /score HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42196 - "GET /score HTTP/1.1" 200 OK
