@@ -13,7 +13,7 @@ export default function AttackPropagationSimulator() {
 
     try {
       const impactRes = await fetch(
-        "http://localhost:8000/api/financial-impact",
+        "https://cyber-resilience-backend.onrender.com/api/financial-impact",
         {
           method: "POST",
           headers: {
@@ -27,7 +27,7 @@ export default function AttackPropagationSimulator() {
       );
 
       const recoveryRes = await fetch(
-        "http://localhost:8000/api/recovery-plan",
+        "https://cyber-resilience-backend.onrender.com/api/recovery-plan",
         {
           method: "POST",
           headers: {

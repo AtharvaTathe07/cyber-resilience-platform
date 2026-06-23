@@ -1,7 +1,7 @@
 async function getAccounts() {
   try {
     const res = await fetch(
-      "http://localhost:8000/api/accounts",
+      "https://cyber-resilience-backend.onrender.com/api/accounts",
       {
         cache: "no-store",
       }

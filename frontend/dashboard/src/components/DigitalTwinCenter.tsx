@@ -1,6 +1,6 @@
 async function getTopology() {
   const res = await fetch(
-    "http://localhost:8000/api/topology",
+    "https://cyber-resilience-backend.onrender.com/api/topology",
     {
       cache: "no-store",
     }

@@ -18,7 +18,7 @@ import SimulationPanel from "@/components/SimulationPanel";
 async function getScore() {
   try {
     const res = await fetch(
-      "http://localhost:8000/api/resilience-score",
+      "https://cyber-resilience-backend.onrender.com/api/resilience-score",
       {
         cache: "no-store",
       }

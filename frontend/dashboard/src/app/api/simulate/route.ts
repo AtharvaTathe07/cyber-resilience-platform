@@ -2,7 +2,7 @@ export async function POST(request: Request) {
   const body = await request.json();
 
   const response = await fetch(
-    "http://localhost:8000/api/simulate",
+    "https://cyber-resilience-backend.onrender.com/api/simulate",
     {
       method: "POST",
       headers: {

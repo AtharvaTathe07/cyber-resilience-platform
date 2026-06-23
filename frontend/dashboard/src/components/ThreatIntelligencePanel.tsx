@@ -1,6 +1,6 @@
 async function getThreats() {
   const res = await fetch(
-    "http://localhost:8000/api/threats",
+    "https://cyber-resilience-backend.onrender.com/api/threats",
     {
       cache: "no-store",
     }
