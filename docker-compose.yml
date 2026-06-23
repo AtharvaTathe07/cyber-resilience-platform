@@ -1,0 +1,32 @@
+version: '3.9'
+
+services:
+
+  postgres:
+    image: postgres:16
+    container_name: cr-postgres
+    environment:
+      POSTGRES_USER: cyber
+      POSTGRES_PASSWORD: cyber123
+      POSTGRES_DB: resilience
+    ports:
+      - "5432:5432"
+
+  neo4j:
+    image: neo4j:5
+    container_name: cr-neo4j
+    environment:
+      NEO4J_AUTH: neo4j/password123
+    ports:
+      - "7474:7474"
+      - "7687:7687"
+
+  zookeeper:
+    image: confluentinc/cp-zookeeper:latest
+    container_name: cr-zookeeper
+    environment:
+      ZOOKEEPER_CLIENT_PORT: 2181
+    ports:
+      - "2181:2181"
+
+ 

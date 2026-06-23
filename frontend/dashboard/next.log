@@ -1,0 +1,15 @@
+nohup: ignoring input
+
+> dashboard@0.1.0 dev
+> next dev
+
+▲ Next.js 16.2.7 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://10.0.4.75:3000
+- Environments: .env.local
+✓ Ready in 1438ms
+
+ GET / 200 in 7.8s (next.js: 153ms, application-code: 7.7s)
+ GET / 200 in 16.2s (next.js: 5ms, application-code: 16.2s)
+ GET / 200 in 16.0s (next.js: 5ms, application-code: 16.0s)
+ POST /api/simulate 200 in 121ms (next.js: 64ms, application-code: 56ms)
